@@ -1,0 +1,53 @@
+/* investment-styles.css */
+
+/* Common styling for all investment pages */
+.investment-header {
+  background-color: #e6f2ff;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #00557f;
+}
+
+.chart-section, .info-section {
+  padding: 20px;
+}
+
+.table th, .table td {
+  text-align: center;
+}
+
+.investment-table {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.investment-info {
+  margin-top: 20px;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.pie-chart-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.pie-labels {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+.pie-chart-container {
+  max-width: 300px;   /* or whatever width you prefer */
+  width: 100%;
+  height: auto;
+}
+
+.pie-chart-container canvas {
+  width: 100% !important;
+  height: auto !important;
+}

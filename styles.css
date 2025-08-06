@@ -1,0 +1,60 @@
+/* styles.css content will be added here *//* Base layout */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pastel-sidebar {
+  background-color: #f2f6f9;   /* Light pastel blue-gray */
+  width: 220px;
+  height: 100vh;
+  color: #333;
+  border-right: 1px solid #ccc;
+  padding: 20px;
+}
+
+/* Top navbar pastel color */
+.pastel-header {
+  background-color: #cde3f2;   /* Light pastel sky blue */
+  padding: 1rem;
+  border-bottom: 1px solid #bbb;
+}
+
+/* Link styles */
+.nav-link {
+  color: #444;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 6px 10px;
+  transition: background 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #ddeaf7;   /* Slightly darker pastel on hover */
+  color: #000;
+  text-decoration: none;
+}
+
+/* Button overrides */
+.btn-outline-secondary {
+  border-color: #7a9eb1;
+  color: #446a7f;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #dceaf5;
+  color: #1f3f55;
+}
+
+/* Log Out button */
+.btn-danger {
+  background-color: #f7b2ad;
+  border: none;
+  color: #681616;
+}
+
+.btn-danger:hover {
+  background-color: #f28c84;
+  color: #fff;
+}
